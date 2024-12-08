@@ -1,0 +1,1 @@
+# Bine ați venit pe wiki-ul ISAD-G!
