@@ -1,1 +1,0 @@
-Welcome to the GitHub Wiki for ISAD(G) in 
