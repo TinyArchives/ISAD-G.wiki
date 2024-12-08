@@ -1,0 +1,1 @@
+ Welcome to the ISAD(G) Wiki for basic support in 18 languages.  
