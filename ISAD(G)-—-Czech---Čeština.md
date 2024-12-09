@@ -8,7 +8,7 @@ Naším cílem je zpřístupnit archivní popis všem, od profesionálů po ty, 
 
 ---
 
-#  Čeština ISAD-G
+# ISAD-G Čeština
 
 [CBPS_2009_Guidelines_ISADG_Second-edition_CZ.pdf](https://github.com/user-attachments/files/18055833/CBPS_2009_Guidelines_ISADG_Second-edition_CZ.pdf)
 
