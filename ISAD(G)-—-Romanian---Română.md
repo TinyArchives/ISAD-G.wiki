@@ -9,7 +9,7 @@ Scopul nostru este să facem descrierea arhivistică mai accesibilă pentru toat
 
 ---
 
-# ISAD-G  Română
+# ISAD-G  Română (Sursă: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_RO.pdf](https://github.com/user-attachments/files/18055847/CBPS_2000_Guidelines_ISADG_Second-edition_RO.pdf)
 
