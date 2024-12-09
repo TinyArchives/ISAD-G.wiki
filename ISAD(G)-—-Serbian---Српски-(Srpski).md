@@ -9,7 +9,7 @@ ISAD-G вики је део репозиторијума отвореног ко
 
 ---
 
-# ISAD-G  Српски
+# ISAD-G  Српски (Извор (Izvor): [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_SR.pdf](https://github.com/user-attachments/files/18055836/CBPS_2000_Guidelines_ISADG_Second-edition_SR.pdf)
 
