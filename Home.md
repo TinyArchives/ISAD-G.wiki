@@ -18,7 +18,7 @@ This repository is open source. Tiny Archives is a new Tech Startup. Yes, we are
 
 These translations were prepared using AI (ChatGPT-4). While we strive to ensure accuracy, we kindly ask for your understanding if the translations appear rudimentary or do not fully accommodate regional dialects and expressions. If you notice any errors or have suggestions for improvement, we welcome your feedback to make this resource as inclusive and accurate as possible for all users. Thank you for your patience and support!
 
-# ISAD(G) translations in 17 languages
+# ISAD(G) translations in 17 languages (Source: ICA)
 
 [Croatian Hrvatski ](https://github.com/TinyArchives/ISAD-G/wiki/ISAD(G)-%E2%80%94-Croatian---Hrvatski)
 
