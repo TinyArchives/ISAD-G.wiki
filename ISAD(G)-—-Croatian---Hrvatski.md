@@ -6,6 +6,8 @@ ISAD-G Wiki je dio open-source repozitorija na GitHubu i održava se kao neovisn
 
 Naš cilj je učiniti arhivsku deskripciju pristupačnijom i funkcionalnijom za sve—od profesionalaca do onih koji rade na osobnim zbirkama. **Vaše povratne informacije i doprinosi ovom resursu su dobrodošli i cijenjeni!**
 
+---
+
 [isad_g_2_edition_hr.pdf](https://github.com/user-attachments/files/18055821/isad_g_2_edition_hr.pdf)
 
 ---
