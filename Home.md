@@ -56,6 +56,6 @@ These translations were prepared using AI (ChatGPT-4). While we strive to ensure
 
 # Create and Share an ISAD-G Translation in Your Language
 
-We invite you to contribute an ISAD-G translation in your own language to make this essential standard even more accessible. While our engineers are mostly from India, for example, **we do not yet have a Hindi version**. Did you know there are over 7,000 languages spoken in the world today, many of which are also written?
+We invite you to contribute an ISAD-G translation in your own language to make this essential standard even more accessible. While our engineers are mostly from India, for example, **we do not yet have a Hindi version**. 
 
 If you would like to create an ISAD-G translation in your language, we encourage you to submit it to us for inclusion in this repository and to the [International Council on Archives (ICA)](https://www.ica.org/) for their consideration on their official page. Let's bridge language gaps and make archival standards truly global.
