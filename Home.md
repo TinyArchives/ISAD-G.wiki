@@ -1,8 +1,8 @@
 # Welcome to the ISAD-G wiki!
 
-This wiki was created by Tiny Archives to support our global users in utilizing our FACTool (Finding Aid Creation Tool). It serves as a resource for archivists and other users to better understand and apply the General International Standard Archival Description (ISAD-G) in their archives and personal archives work.
+This wiki was created by [Tiny Archives](https://tinyarchives.com/) to support our global users in utilizing our FACTool (Finding Aid Creation Tool). It serves as a resource for archivists and other users to better understand and apply the General International Standard Archival Description (ISAD-G) in their archives and personal archives work.
 
-The ISAD-G Wiki is part of an open-source repository on GitHub and is maintained as an independent initiative. While this wiki is inspired by the principles of ISAD-G, it is not officially affiliated with the International Council on Archives (ICA) or any of its governing bodies.
+The ISAD-G Wiki is part of an open-source repository on GitHub and is maintained as an independent initiative. While this wiki is inspired by the principles of ISAD-G, it is not officially affiliated with the [International Council on Archives (ICA)](https://www.ica.org/) or any of its governing bodies.
 
 We aim to make archival description more accessible and functional for everyone, from professionals to those working on personal collections. **Your feedback and contributions to this resource are welcome and appreciated!**
 
@@ -56,6 +56,6 @@ These translations were prepared using AI (ChatGPT-4). While we strive to ensure
 
 # Create and Share an ISAD-G Translation in Your Language
 
-We invite people from around the world to contribute ISAD-G translations in their own languages to make this vital standard even more accessible. While our engineers are mostly from India, for example, we do not yet have a Hindi version. Did you know there are over 7,000 languages spoken in the world today, many of which are also written?
+We invite you to contribute an ISAD-G translation in your own language to make this essential standard even more accessible. While our engineers are mostly from India, for example, **we do not yet have a Hindi version**. Did you know there are over 7,000 languages spoken in the world today, many of which are also written?
 
-If you would like to create an ISAD-G translation in your language, we encourage you to submit it to us for inclusion in this repository and to the International Council on Archives (ICA) for their consideration on their official page. Together, we can bridge language gaps and make archival standards truly global.
+If you would like to create an ISAD-G translation in your language, we encourage you to submit it to us for inclusion in this repository and to the [International Council on Archives (ICA)](https://www.ica.org/) for their consideration on their official page. Let's bridge language gaps and make archival standards truly global.
