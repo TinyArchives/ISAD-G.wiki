@@ -8,7 +8,7 @@ Naším cílem je zpřístupnit archivní popis všem, od profesionálů po ty, 
 
 ---
 
-# ISAD-G Čeština
+# ISAD-G Čeština (Zdroj: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2009_Guidelines_ISADG_Second-edition_CZ.pdf](https://github.com/user-attachments/files/18055833/CBPS_2009_Guidelines_ISADG_Second-edition_CZ.pdf)
 
