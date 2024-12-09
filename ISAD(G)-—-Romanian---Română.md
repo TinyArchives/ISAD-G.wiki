@@ -9,6 +9,8 @@ Scopul nostru este să facem descrierea arhivistică mai accesibilă pentru toat
 
 ---
 
+# ISAD-G  Română
+
 [CBPS_2000_Guidelines_ISADG_Second-edition_RO.pdf](https://github.com/user-attachments/files/18055847/CBPS_2000_Guidelines_ISADG_Second-edition_RO.pdf)
 
 ---
