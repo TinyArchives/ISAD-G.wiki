@@ -9,7 +9,7 @@
 
 ---
 
-#  Ελληνικά ISAD-G
+#  Ελληνικά ISAD-G (Πηγή (Pigi): [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_ISADG_Second-edition_EL.pdf](https://github.com/user-attachments/files/18055925/CBPS_ISADG_Second-edition_EL.pdf)
 
