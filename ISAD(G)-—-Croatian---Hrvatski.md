@@ -8,7 +8,7 @@ Naš cilj je učiniti arhivsku deskripciju pristupačnijom i funkcionalnijom za 
 
 ---
 
-# ISAD-G Hrvatski
+# ISAD-G Hrvatski (Izvor: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [isad_g_2_edition_hr.pdf](https://github.com/user-attachments/files/18055821/isad_g_2_edition_hr.pdf)
 
