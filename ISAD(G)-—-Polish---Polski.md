@@ -9,7 +9,7 @@ Naszym celem jest uczynienie opisu archiwalnego bardziej dostępnym dla wszystki
 
 ---
 
-# ISAD-G  Polski
+# ISAD-G  Polski (Źródło: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_PL.pdf](https://github.com/user-attachments/files/18055861/CBPS_2000_Guidelines_ISADG_Second-edition_PL.pdf)
 
