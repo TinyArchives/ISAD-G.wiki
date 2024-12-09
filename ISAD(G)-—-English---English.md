@@ -7,6 +7,7 @@ The ISAD-G Wiki is part of an open-source repository on GitHub and is maintained
 We aim to make archival description more accessible to everyone, from professionals to those working on personal collections. Your feedback and contributions to this resource are welcome and appreciated!
 
 ---
+# English ISAD-G
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_EN.pdf](https://github.com/user-attachments/files/18055929/CBPS_2000_Guidelines_ISADG_Second-edition_EN.pdf)
 
