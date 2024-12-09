@@ -14,7 +14,7 @@ ISAD-G ウィキは GitHub 上のオープンソースリポジトリの一部�
 
 ---
 
-# ISAD-G  日本語
+# ISAD-G  日本語 (ソース (Sōsu): [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [cbps_2000_guidelines_isadg_second-edition_ja_translation_provided_by_the_national_archives_of_japan_rev_0.pdf](https://github.com/user-attachments/files/18055894/cbps_2000_guidelines_isadg_second-edition_ja_translation_provided_by_the_national_archives_of_japan_rev_0.pdf)
 
