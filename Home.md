@@ -56,6 +56,6 @@ These translations were prepared using AI (ChatGPT-4). While we strive to ensure
 
 # Create and Share an ISAD-G Translation in Your Language
 
-We invite you to contribute an ISAD-G translation in your own language to make this essential standard even more accessible. While our engineers are mostly from India, for example, **we do not yet have a Hindi version**. 
+We invite you to contribute an ISAD-G translation in your own language to make this essential standard even more accessible. While our engineers are mostly from India, for example, **we do not yet have a Hindi version**. And while we're thinking of it, our Founder is Italian-American, **we do not yet have an Italian version**, either.
 
 If you would like to create an ISAD-G translation in your language, we encourage you to submit it to us for inclusion in this repository and to the [International Council on Archives (ICA)](https://www.ica.org/) for their consideration on their official page. Let's bridge language gaps and make archival standards truly global.
