@@ -18,7 +18,7 @@
 
 ---
 
-#  עברית ISAD-G
+#  עברית ISAD-G (מקור (Makor): [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 [CBPS_2000_Guidelines_ISADG_Second-edition_HE.pdf](https://github.com/user-attachments/files/18055916/CBPS_2000_Guidelines_ISADG_Second-edition_HE.pdf)
 
 ---
