@@ -9,6 +9,8 @@ Nosso objetivo é tornar a descrição arquivística mais acessível para todos,
 
 ---
 
+# ISAD-G Português
+
 [CBPS_2000_Guidelines_ISADG_Second-edition_PT-appendix.pdf](https://github.com/user-attachments/files/18055849/CBPS_2000_Guidelines_ISADG_Second-edition_PT-appendix.pdf)
 
 ---
