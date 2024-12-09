@@ -9,6 +9,8 @@ Nuestro objetivo es hacer que la descripción archivística sea más accesible p
 
 ---
 
+# ISAD-G  Español
+
 [isad-g-SP.pdf](https://github.com/user-attachments/files/18055844/isad-g-SP.pdf)
 
 ---
