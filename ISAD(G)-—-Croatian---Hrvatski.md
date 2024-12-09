@@ -8,7 +8,7 @@ Naš cilj je učiniti arhivsku deskripciju pristupačnijom i funkcionalnijom za 
 
 ---
 
-# Hrvatski ISAD-G
+# ISAD-G Hrvatski
 
 [isad_g_2_edition_hr.pdf](https://github.com/user-attachments/files/18055821/isad_g_2_edition_hr.pdf)
 
