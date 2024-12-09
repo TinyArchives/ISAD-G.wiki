@@ -8,6 +8,8 @@ ISAD-G вики является частью репозитория с откр
 
 ---
 
+# ISAD-G  Русский
+
 [isad_g_2_rus.pdf](https://github.com/user-attachments/files/18055846/isad_g_2_rus.pdf)
 
 ---
