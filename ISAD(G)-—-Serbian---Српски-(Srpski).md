@@ -9,6 +9,8 @@ ISAD-G вики је део репозиторијума отвореног ко
 
 ---
 
+# ISAD-G  Српски
+
 [CBPS_2000_Guidelines_ISADG_Second-edition_SR.pdf](https://github.com/user-attachments/files/18055836/CBPS_2000_Guidelines_ISADG_Second-edition_SR.pdf)
 
 ---
