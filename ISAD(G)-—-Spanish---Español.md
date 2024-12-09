@@ -6,4 +6,23 @@ El wiki de ISAD-G forma parte de un repositorio de código abierto en GitHub y s
 
 Nuestro objetivo es hacer que la descripción archivística sea más accesible para todos, desde profesionales hasta quienes trabajan en colecciones personales. ¡Tus comentarios y contribuciones a este recurso son bienvenidos y muy valorados!
 
+
+---
+
 [isad-g-SP.pdf](https://github.com/user-attachments/files/18055844/isad-g-SP.pdf)
+
+---
+
+# ¿De qué trata este lugar?
+
+<p dir="ltr" align="left">
+Este repositorio es de código abierto. Tiny Archives es una nueva startup tecnológica. Sí, somos una C-corp. Nuestra FACTool (Herramienta para la Creación de Instrumentos de Consulta) es propietaria. Respetamos y buscamos honrar el trabajo del ICA. También invitamos a personas de todo el mundo a unirse a nosotros en mejorar la accesibilidad y preservación de los archivos — ya sean archivos personales, colecciones archivísticas pequeñas, o archivos en organizaciones culturales, artísticas, religiosas, espirituales, educativas, comunitarias o históricas. Nuestro objetivo es empoderar a las personas (¡sí, personas comunes y corrientes!) y organizaciones para documentar, preservar y compartir los artefactos documentados de sus vidas para las generaciones futuras.
+</p>
+
+---
+
+# Traducciones del wiki creadas con IA
+
+<p dir="ltr" align="left">
+Estas traducciones fueron preparadas utilizando IA (ChatGPT-4). Aunque nos esforzamos por garantizar la precisión, pedimos su comprensión si las traducciones parecen básicas o no reflejan completamente los dialectos y expresiones regionales. Si detecta errores o tiene sugerencias para mejorar, agradeceríamos sus comentarios para hacer que este recurso sea lo más inclusivo y preciso posible para todos los usuarios. ¡Gracias por su paciencia y apoyo!
+</p>
