@@ -7,7 +7,7 @@ Le wiki ISAD-G fait partie d’un dépôt open source sur GitHub et est maintenu
 Notre objectif est de rendre la description archivistique plus accessible à tous, des professionnels aux personnes travaillant sur des collections personnelles. Vos retours et contributions à cette ressource sont les bienvenus et très appréciés !
 
 ---
-# ISAD-G Français
+# ISAD-G Français (Source: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_FR.pdf](https://github.com/user-attachments/files/18055928/CBPS_2000_Guidelines_ISADG_Second-edition_FR.pdf)
 
