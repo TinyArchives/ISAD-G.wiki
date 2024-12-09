@@ -8,7 +8,7 @@ Ons doel is om archiefbeschrijving toegankelijker te maken voor iedereen, van pr
 
 
 ---
-#   Nederlands ISAD-G
+#   Nederlands ISAD-G (Bron: [ICA](https://www.ica.org/resource/isadg-general-international-standard-archival-description-second-edition/))
 
 [CBPS_2000_Guidelines_ISADG_Second-edition_DUTCH.pdf](https://github.com/user-attachments/files/18055933/CBPS_2000_Guidelines_ISADG_Second-edition_DUTCH.pdf)
 
