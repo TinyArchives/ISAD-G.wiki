@@ -16,7 +16,7 @@ This repository is open source. Tiny Archives is a new Tech Startup. Yes, we are
 
 # Wiki translations created with AI
 
-The translation for a wiki greeting to support each language were prepared using AI (ChatGPT-4). We did not create the ISAD-G translations. Those were created by ICA. While we strive to ensure accuracy, we kindly ask for your understanding if the translations appear rudimentary or do not fully accommodate regional dialects and expressions. If you notice any errors or have suggestions for improvement, we welcome your feedback to make this resource as inclusive and accurate as possible for all users. Thank you for your patience and support!
+The translations for our wiki greeting to support each language were prepared using AI (ChatGPT-4). We did not create the ISAD-G translations. Those were created by ICA. While we strive to ensure accuracy, we kindly ask for your understanding if the translations appear rudimentary or do not fully accommodate regional dialects and expressions. If you notice any errors or have suggestions for improvement, we welcome your feedback to make this resource as inclusive and accurate as possible for all users. Thank you for your patience and support!
 
 # ISAD(G) translations in 17 languages (Source: ICA)
 
