@@ -1,6 +1,6 @@
 # Welcome to the ISAD-G wiki!
 
-This wiki was created by [Tiny Archives](https://tinyarchives.com/) to support our global users in utilizing our FACTool (Finding Aid Creation Tool). It serves as a resource for archivists and other users to better understand and apply the General International Standard Archival Description (ISAD-G) in their archives and personal archives work.
+This wiki was created by [Tiny Archives](https://tinyarchives.com/) to support our global users in utilizing ArchiveOS. It serves as a resource for archivists and other users to better understand and apply the General International Standard Archival Description (ISAD-G) in their archives and personal archives work.
 
 The ISAD-G Wiki is part of an open-source repository on GitHub and is maintained as an independent initiative. While this wiki is inspired by the principles of ISAD-G, it is not officially affiliated with the [International Council on Archives (ICA)](https://www.ica.org/) or any of its governing bodies.
 
@@ -12,7 +12,7 @@ The 17 links below direct you to ISAD(G) translations in various languages, with
 
 # What is this place about
 
-This repository is open source. Tiny Archives is a new Tech Startup. Yes, we are a C-corp. Our FACTool (Finding Aid Creation Tool) is proprietary. We respect and seek to honor the work of the ICA. And we extend an invitation to people around the globe to join us in advancing archival accessibility and preservation—of our personal archives, tiny archival collections, and archives at cultural, artistic, religious, spiritual, educational, community, and historical organizations. We aim to empower people (yes, normal everyday people!) and organizations to document, preserve, and share their documented artifacts of their lives for future generations.
+This repository is open source. Tiny Archives is a new Archives Tech Startup. Yes, we are a C-corp. ArchiveOS is proprietary. We respect and seek to honor the work of the ICA. And we extend an invitation to people around the globe to join us in advancing archival accessibility and preservation—of our personal archives, tiny archival collections, and archives at cultural, artistic, religious, spiritual, educational, community, and historical organizations. We aim to empower people (yes, normal everyday people!) and organizations to document, preserve, and share their documented artifacts of their lives for future generations.
 
 # Wiki translations created with AI
 
